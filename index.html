@@ -20,6 +20,8 @@ section{display:none;padding:24px 15px}
 section.active{display:block}
 h2{color:#a40000}
 .btn{display:block;background:#a40000;color:white;padding:15px;margin:16px auto;border-radius:9px;text-decoration:none;max-width:300px}
+ .visitor-card{max-width:680px;margin:18px auto;padding:22px;border:2px solid #d4af37;border-radius:14px;background:#fffaf0}
+ .visitor-card p{margin:8px 0}
 footer{background:#a40000;color:white;padding:18px;margin-top:30px}
 </style>
 </head>
@@ -35,6 +37,7 @@ footer{background:#a40000;color:white;padding:18px;margin-top:30px}
 <button onclick="showTab('announcements',this)">Announcements</button>
 <button onclick="showTab('prayer',this)">Prayer Requests</button>
 <button onclick="showTab('events',this)">Events</button>
+<button onclick="showTab('visitor',this)">Visitor Connect</button>
 </nav>
 <section id="home" class="active">
 <h2>Welcome to NDFM!</h2>
@@ -63,6 +66,14 @@ footer{background:#a40000;color:white;padding:18px;margin-top:30px}
 <p>Use your banking app to give through Zelle.</p>
 <h3>Mail Your Gift</h3>
 <p>New Deliverance Fellowship Ministries<br>6602 Martin Luther King Jr. Blvd.<br>Houston, Texas 77033</p>
+</section>
+<section id="visitor">
+<h2>Welcome to NDFM!</h2>
+<div class="visitor-card">
+<h3>We Would Love to Connect With You!</h3>
+<p>Let us know you visited and how we may serve you.</p>
+<a class="btn" href="visitor.html" target="_blank" rel="noopener noreferrer">Open Visitor Registration Form</a>
+</div>
 </section>
 <footer>
 <p>New Deliverance Fellowship Ministries</p>

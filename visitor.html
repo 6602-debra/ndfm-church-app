@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visitor Connect | New Deliverance Fellowship Ministries</title>
+<meta name="description" content="Register as a visitor at New Deliverance Fellowship Ministries.">
+<link rel="icon" type="image/png" href="file_0000000090308212a23cdf36df0567c5.png">
+<style>
+:root{--red:#a40000;--gold:#d4af37;--cream:#fffaf0}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:#333}
+header{background:var(--red);color:white;text-align:center;padding:24px 16px;border-bottom:5px solid var(--gold)}
+header h1{margin:0;font-size:clamp(24px,6vw,38px)}
+header p{margin:8px 0 0;font-weight:bold}
+main{width:min(680px,calc(100% - 28px));margin:24px auto}
+.form-card{background:white;border:2px solid var(--gold);border-radius:14px;padding:20px;box-shadow:0 4px 16px rgba(80,0,0,.08)}
+.form-card h2{color:var(--red);text-align:center;margin-top:0}
+.field{margin:16px 0}
+.field label,.group legend{display:block;margin-bottom:7px;color:#380000;font-weight:bold}
+input[type="text"],input[type="email"],input[type="tel"],textarea,select{width:100%;padding:12px;border:1px solid #bbb;border-radius:8px;font-size:16px}
+textarea{min-height:110px;resize:vertical}
+.group{border:0;margin:16px 0;padding:0}
+.options{display:flex;flex-wrap:wrap;gap:12px}
+.options label{display:flex!important;align-items:center;gap:6px;font-weight:normal!important;margin:0!important}
+button{width:100%;border:0;border-radius:9px;background:var(--red);color:white;padding:15px;font-size:18px;font-weight:bold;cursor:pointer}
+button:hover,button:focus{background:#7d0000}
+.privacy{font-size:13px;line-height:1.5;text-align:center;color:#555}
+.back{text-align:center;margin:18px}
+.back a{color:var(--red);font-weight:bold}
+.qr-link{text-align:center;margin-top:14px}
+.qr-link a{color:#380000}
+</style>
+</head>
+<body>
+<header>
+<h1>Welcome to NDFM!</h1>
+<p>We Would Love to Connect With You!</p>
+</header>
+<main>
+<div class="form-card">
+<h2>Visitor Connect</h2>
+<form action="https://formsubmit.co/debstring@aol.com" method="POST">
+<input type="hidden" name="_subject" value="New NDFM Visitor Connection">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="true">
+<input type="hidden" name="_next" value="https://6602-debra.github.io/ndfm-church-app/visitor-thanks.html">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+<div class="field">
+<label for="full-name">Full Name</label>
+<input id="full-name" type="text" name="Full Name" autocomplete="name" required>
+</div>
+<div class="field">
+<label for="email">Email Address</label>
+<input id="email" type="email" name="Email Address" autocomplete="email" required>
+</div>
+<div class="field">
+<label for="phone">Phone Number</label>
+<input id="phone" type="tel" name="Phone Number" autocomplete="tel" required>
+</div>
+
+<fieldset class="group">
+<legend>Is this your first time visiting?</legend>
+<div class="options">
+<label><input type="radio" name="First Time Visiting" value="Yes" required> Yes</label>
+<label><input type="radio" name="First Time Visiting" value="No"> No</label>
+</div>
+</fieldset>
+
+<fieldset class="group">
+<legend>How are you visiting?</legend>
+<div class="options">
+<label><input type="radio" name="Visiting Location" value="In Sanctuary" required> In Sanctuary</label>
+<label><input type="radio" name="Visiting Location" value="Online"> Online</label>
+</div>
+</fieldset>
+
+<fieldset class="group">
+<legend>Would you like someone to contact you?</legend>
+<div class="options">
+<label><input type="radio" name="Request Contact" value="Yes" required> Yes</label>
+<label><input type="radio" name="Request Contact" value="No"> No</label>
+</div>
+</fieldset>
+
+<div class="field">
+<label for="comments">Optional Comments</label>
+<textarea id="comments" name="Optional Comments" placeholder="How can we connect with you?"></textarea>
+</div>
+<button type="submit">Submit Visitor Information</button>
+<p class="privacy">Your information is sent privately to New Deliverance Fellowship Ministries and is not stored on this public website.</p>
+</form>
+</div>
+<p class="back"><a href="index.html">&larr; Return to NDFM Church App</a></p>
+<p class="qr-link"><a href="assets/ndfm-visitor-qr.png" download>Download the Visitor Connect QR code</a></p>
+</main>
+</body>
+</html>
